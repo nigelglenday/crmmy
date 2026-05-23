@@ -1,6 +1,18 @@
-# crmmy
+```
+  ___ _ __ _ __ ___  _ __ ___  _   _
+ / __| '__| '_ ` _ \| '_ ` _ \| | | |
+| (__| |  | | | | | | | | | | | |_| |
+ \___|_|  |_| |_| |_|_| |_| |_|\__, |
+                               |___/
+```
 
 **A file-based CRM your AI agent can maintain.**
+
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![Dependencies](https://img.shields.io/badge/deps-pydantic%20%2B%20pyyaml-blue.svg)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+![status](https://img.shields.io/badge/status-v0.1-orange.svg)
 
 crmmy is the smallest CRM that holds up: plain markdown records, validated by a schema, compiled into a queryable index and a zero-dependency HTML dashboard. No database, no SaaS, no login. Because the records are markdown with structured frontmatter, both you and an AI agent can keep it current, and every change is a clean git diff.
 
