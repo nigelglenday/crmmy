@@ -1,0 +1,180 @@
+{
+  "title": "Acme Sales CRM",
+  "generated": "2026-05-23T04:47:43+00:00",
+  "today": "2026-05-22",
+  "summary": {
+    "n_deals": 3,
+    "n_contacts": 3,
+    "stage_counts": {
+      "top-lead": 1,
+      "stage-2": 1,
+      "closed-won": 1
+    },
+    "status_counts": {
+      "champion": 1,
+      "customer": 1,
+      "prospect": 1
+    },
+    "n_overdue": 1,
+    "n_due_soon": 1
+  },
+  "deals": {
+    "acme-robotics": {
+      "type": "deal",
+      "company": "Acme Robotics",
+      "link": "https://example.com/crm/acme-robotics",
+      "stage": "top-lead",
+      "status": "pilot scoping; champion engaged, exec buy-in pending",
+      "value": "30k/yr",
+      "owner": "you",
+      "champion": "jane-rivera",
+      "contacts": [
+        "jane-rivera"
+      ],
+      "last_contact": "2026-05-10",
+      "next_touch": "2026-05-18",
+      "next_action": "send pilot proposal with one number, one date, one owner",
+      "tags": [
+        "manufacturing",
+        "warm"
+      ],
+      "ref": null,
+      "slug": "acme-robotics",
+      "overdue": true,
+      "due_soon": false,
+      "days_until_touch": -4,
+      "days_since_contact": 12,
+      "notes": "Jane reached out after the webinar. Strong fit on the shop-floor knowledge-capture use case. Needs her VP Ops to sign off on budget. Next touch is overdue.",
+      "link_resolved": "https://example.com/crm/acme-robotics"
+    },
+    "globex": {
+      "type": "deal",
+      "company": "Globex",
+      "link": null,
+      "stage": "stage-2",
+      "status": "evaluating; wants to see it on their own data",
+      "value": "TBD",
+      "owner": "you",
+      "champion": null,
+      "contacts": [
+        "sam-okafor"
+      ],
+      "last_contact": "2026-05-20",
+      "next_touch": "2026-05-27",
+      "next_action": "pre-build a sample of their workflow and send a walkthrough",
+      "tags": [
+        "logistics"
+      ],
+      "ref": null,
+      "slug": "globex",
+      "overdue": false,
+      "due_soon": true,
+      "days_until_touch": 5,
+      "days_since_contact": 2,
+      "notes": "Sam is interested but hasn't committed time. Pre-build their own context so the first session isn't a blank page.",
+      "link_resolved": null
+    },
+    "initech": {
+      "type": "deal",
+      "company": "Initech",
+      "link": null,
+      "stage": "closed-won",
+      "status": "signed annual contract",
+      "value": "24k/yr",
+      "owner": "you",
+      "champion": "maria-chen",
+      "contacts": [
+        "maria-chen"
+      ],
+      "last_contact": "2026-04-30",
+      "next_touch": "2026-07-30",
+      "next_action": "quarterly check-in; expansion to a second team",
+      "tags": [
+        "software",
+        "expansion-candidate"
+      ],
+      "ref": null,
+      "slug": "initech",
+      "overdue": false,
+      "due_soon": false,
+      "days_until_touch": 69,
+      "days_since_contact": 22,
+      "notes": "First closed deal. Maria championed it internally. Expansion path to a second team next quarter.",
+      "link_resolved": null
+    }
+  },
+  "contacts": {
+    "jane-rivera": {
+      "type": "contact",
+      "name": "Jane Rivera",
+      "email": "jane@acmerobotics.example",
+      "company": "Acme Robotics",
+      "role": "Director of Operations",
+      "status": "champion",
+      "owner": "you",
+      "deals": [
+        "acme-robotics"
+      ],
+      "last_contact": "2026-05-10",
+      "next_touch": "2026-05-18",
+      "source": "webinar",
+      "tags": [
+        "warm",
+        "champion"
+      ],
+      "slug": "jane-rivera",
+      "overdue": true,
+      "due_soon": false,
+      "days_until_touch": -4,
+      "days_since_contact": 12,
+      "notes": "Found us at the ops-automation webinar. Internal champion; needs her VP to approve budget."
+    },
+    "maria-chen": {
+      "type": "contact",
+      "name": "Maria Chen",
+      "email": "maria@initech.example",
+      "company": "Initech",
+      "role": "VP Finance",
+      "status": "customer",
+      "owner": "you",
+      "deals": [
+        "initech"
+      ],
+      "last_contact": "2026-04-30",
+      "next_touch": "2026-07-30",
+      "source": "referral",
+      "tags": [
+        "reference"
+      ],
+      "slug": "maria-chen",
+      "overdue": false,
+      "due_soon": false,
+      "days_until_touch": 69,
+      "days_since_contact": 22,
+      "notes": "Champion who closed the first deal. Willing to be a reference. Expansion candidate."
+    },
+    "sam-okafor": {
+      "type": "contact",
+      "name": "Sam Okafor",
+      "email": "sam@globex.example",
+      "company": "Globex",
+      "role": "Head of Logistics",
+      "status": "prospect",
+      "owner": "you",
+      "deals": [
+        "globex"
+      ],
+      "last_contact": "2026-05-20",
+      "next_touch": "2026-05-27",
+      "source": "inbound",
+      "tags": [],
+      "slug": "sam-okafor",
+      "overdue": false,
+      "due_soon": true,
+      "days_until_touch": 5,
+      "days_since_contact": 2,
+      "notes": "Curious, time-constrained. Pre-build their workflow to convert curiosity to conviction."
+    }
+  },
+  "dangling_refs": []
+}

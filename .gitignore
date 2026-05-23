@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Generated outputs at a real instance root (the example's are committed as a demo)
+/state.json
+/dashboard.html
